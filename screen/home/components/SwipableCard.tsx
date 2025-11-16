@@ -10,7 +10,7 @@ const WIDTH = Dimensions.get('window').width;
 const TRESH_HOLD = WIDTH * .25;
 
 export default function SwipableCard({ card, onSwipeComplete }: SwipableCardProps) {
-    const { translateX, translateY, rotation, CardStyle, gesture } = useSwipableCard({ card, onSwipeComplete });
+    const { translateX, translateY, rotation, CardStyle, gesture,fade } = useSwipableCard({ card, onSwipeComplete });
     return (
         <GestureDetector gesture={gesture}>
             <Animated.View style={[styles.card, CardStyle]}>
